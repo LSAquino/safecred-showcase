@@ -1,26 +1,26 @@
 # SafeCred
 
-Aplicativo de gestão de empréstimos e cobranças, web e mobile, desenvolvido do zero e em produção.
+Loan and collections management app for web and mobile, built from scratch and in production.
 
-## O problema
+## The problem
 
-Quem empresta dinheiro de forma recorrente, como pequenos credores e autônomos, controla parcelas, vencimentos e pagamentos em caderno ou planilha, perdendo o controle de quem deve, quanto deve e o que já foi pago. O SafeCred centraliza esse controle num aplicativo simples e seguro.
+People who lend money on a recurring basis, such as small lenders and self-employed professionals, track installments, due dates, and payments in notebooks or spreadsheets, losing track of who owes what and what has already been paid. SafeCred centralizes that control in a simple, secure app.
 
-## Funcionalidades
+## Features
 
-- Cadastro de clientes e contratos de empréstimo
-- Controle de parcelas, vencimentos e pagamentos
-- Visão clara de valores a receber e inadimplência
-- Acesso web e mobile, com os dados sincronizados
+- Client and loan contract registration
+- Tracking of installments, due dates, and payments
+- Clear view of amounts receivable and overdue payments
+- Web and mobile access, with data kept in sync
 
-## Arquitetura e stack
+## Architecture and stack
 
-- **Mobile:** React Native com Expo e TypeScript
-- **Backend e dados:** Supabase, com PostgreSQL e autenticação
-- **Infraestrutura:** serviços em nuvem, com o produto em operação real
+- **Mobile:** React Native with Expo and TypeScript
+- **Backend and data:** Supabase, with PostgreSQL and authentication
+- **Infrastructure:** cloud services, with the product running in real-world operation
 
-> O código-fonte é privado por ser um produto comercial em operação. Este repositório apresenta o produto e a arquitetura. Posso detalhar decisões técnicas numa conversa.
+> The source code is private because this is a commercial product in operation. This repository showcases the product and its architecture. I can walk through the technical decisions in a conversation.
 
-## Autor
+## Author
 
-Lucas Aquino, desenvolvedor full stack. [LinkedIn](https://www.linkedin.com/in/lucas-aquino-01/) · [GitHub](https://github.com/LSAquino)
+Lucas Aquino, full stack developer. [LinkedIn](https://www.linkedin.com/in/lucas-aquino-01/) · [GitHub](https://github.com/LSAquino)
